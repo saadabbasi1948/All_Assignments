@@ -225,7 +225,7 @@ The following screenshots show the freelancing profiles created on each platform
 
 #### 1. Upwork Profile
 
-![Upwork Profile Screenshot] [https://drive.google.com/file/d/1Hxb25VgCWhaTOw-boEfiC_-H5vx9Jera/view?usp=drive_link]
+![Upwork Profile Screenshot](Upwork.jpg)
 
 [Visit Upwork](https://www.upwork.com/freelancers/~01520142c48fd29ec9?mp_source=share)
 
